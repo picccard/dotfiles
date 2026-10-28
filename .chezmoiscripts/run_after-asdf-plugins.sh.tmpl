@@ -1,0 +1,12 @@
+{{ if eq .chezmoi.os "darwin" -}}
+#!/bin/bash
+
+asdf plugin add kubectl https://github.com/asdf-community/asdf-kubectl.git
+asdf plugin add helm https://github.com/Antiarchitect/asdf-helm.git
+asdf plugin add helmfile https://github.com/feniix/asdf-helmfile.git
+asdf plugin add kustomize https://github.com/Banno/asdf-kustomize.git
+asdf plugin add terraform https://github.com/asdf-community/asdf-hashicorp.git
+asdf plugin add vault https://github.com/asdf-community/asdf-hashicorp.git
+asdf plugin add packer https://github.com/asdf-community/asdf-hashicorp.git
+
+{{ end -}}

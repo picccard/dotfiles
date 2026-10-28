@@ -1,0 +1,8 @@
+if (!(Test-Path -Path "$HOME\Documents\PowerShell\Modules")) {
+    New-Item -ItemType Directory -Path "$HOME\Documents\PowerShell\Modules"
+}
+
+
+flux completion powershell > $HOME\Documents\PowerShell\Modules\flux-completion.ps1
+
+flux-operator completion powershell > $HOME\Documents\PowerShell\Modules\flux-operator-completion.ps1

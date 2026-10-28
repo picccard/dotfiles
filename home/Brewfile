@@ -6,11 +6,19 @@ brew "wget"
 brew "watch"
 brew "mise"
 brew "sops"
+# brew "chezmoi"
 
 # source control and ci
 brew "git"
 brew "gh"
 brew "act"
+
+# brew "asdf"
+# asdf plugin add kubectl https://github.com/asdf-community/asdf-kubectl.git
+# asdf list all kubectl
+# asdf install kubectl 1.33.2
+# asdf set kubectl 1.33.2
+# kubectl version --client
 
 # gpg
 brew "gnupg"
@@ -19,6 +27,7 @@ brew "pinentry-mac"
 # terminal
 brew "starship"
 cask "copilot-cli"
+# cask "cmux"
 
 # pwsh
 cask "powershell"
@@ -58,6 +67,9 @@ vscode "redhat.vscode-yaml"
 vscode "hashicorp.terraform"
 vscode "ms-azuretools.vscode-azureterraform"
 
+# ai
+cask claude-code
+
 # browser
 cask "firefox"
 cask "google-chrome"
@@ -83,6 +95,10 @@ cask "vlc"
 
 # remote desktop client
 cask "windows-app"
+
+# azure vpn
+brew "mas" # mac app store cli
+mas "Azure VPN Client", id: 1553936137
 
 # windows style alt tab
 cask "alt-tab"

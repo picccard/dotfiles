@@ -1,0 +1,9 @@
+{{ if eq .chezmoi.os "darwin" -}}
+#!/bin/bash
+
+# container
+# podman machine init --cpus 6 --memory 8192 --disk-size 50
+# [podman-desktop] On the macOS ARM64 platform, warning that the krunkit binary is unavailable
+# kind create cluster --name kind-cluster --wait 5m --image kindest/node:v1.35.0
+
+{{ end -}}

@@ -23,6 +23,11 @@ alias ll='ls -lha'
 alias gf='git fetch --prune'
 alias gp='git pull --rebase'
 
+alias dnspub='sudo networksetup -setdnsservers Wi-Fi 1.1.1.1'
+alias dnspriv='sudo networksetup -setdnsservers Wi-Fi 10.0.0.4'
+
+alias ghe='GH_HOST=udi-emu.ghe.com gh'
+
 alias k='kubectl'
 alias kctx='kubectx'
 alias kns='kubens'
@@ -30,3 +35,11 @@ alias kns='kubens'
 export DOCKER_HOST="unix://$(podman machine inspect podman-machine-default --format '{{ .ConnectionInfo.PodmanSocket.Path }}')"
 
 export BASH_SILENCE_DEPRECATION_WARNING=1
+
+export LANG=en_US.UTF-8
+export EDITOR=nano
+# command -v flux >/dev/null && source <(flux completion bash)
+# command -v flux-operator >/dev/null && source <(flux-operator completion bash)
+# export PATH="${ASDF_DATA_DIR:-$HOME/.asdf}/shims:$PATH"
+# export DOCKER_HOST="unix:///var/folders/4g/examplefolder/T/podman/podman-machine-default-api.sock"
+# git checkout $(git branch -a | grep -v '/HEAD\s' | sed 's#^..##' | awk '{print $1}' | sed 's#^remotes/[^/]*/##' | fzf)
