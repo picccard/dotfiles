@@ -13,4 +13,7 @@ defaults -currentHost write com.apple.controlcenter.plist BatteryShowPercentage 
 defaults write com.apple.controlcenter.plist "NSStatusItem Visible KeyboardBrightness" -bool false
 defaults -currentHost write com.apple.controlcenter KeyboardBrightness -int "1"
 
+PROFILE=$(defaults read com.apple.Terminal "Default Window Settings")
+/usr/libexec/PlistBuddy -c "Set :'Window Settings':'$PROFILE':useOptionAsMetaKey false" ~/Library/Preferences/com.apple.Terminal.plist && killall Terminal
+
 {{ end -}}
